@@ -1,0 +1,26 @@
+command_id: DB33.0124
+test_cases:
+- expected_values:
+    LAMBDA11_VOLT: 0.99338
+    O2S11_VOLT: 2.29248
+  response: 18DAF1100641247F27495C
+- expected_values:
+    LAMBDA11_VOLT: 0.99924
+    O2S11_VOLT: 2.30469
+  response: 18DAF1100641247FE749C0
+- expected_values:
+    LAMBDA11_VOLT: 1.01263
+    O2S11_VOLT: 2.32666
+  response: 18DAF110064124819E4A74
+- expected_values:
+    LAMBDA11_VOLT: 1.01303
+    O2S11_VOLT: 2.32043
+  response: 18DAF11006412481AB4A41
+- expected_values:
+    LAMBDA11_VOLT: 1.01437
+    O2S11_VOLT: 2.32666
+  response: 18DAF11006412481D74A74
+- expected_values:
+    LAMBDA11_VOLT: 1.01675
+    O2S11_VOLT: 2.33032
+  response: 18DAF11006412482254A92
