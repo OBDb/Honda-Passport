@@ -1,0 +1,14 @@
+command_id: DA10.10.22E600
+test_cases:
+- expected_values:
+    PASSPORT_RAW_10_E600: 46
+  response: 18DAF1100562E6002EFE
+- expected_values:
+    PASSPORT_RAW_10_E600: 51
+  response: 18DAF1100562E6003301
+- expected_values:
+    PASSPORT_RAW_10_E600: 55
+  response: 18DAF1100562E60037FF
+- expected_values:
+    PASSPORT_RAW_10_E600: 56
+  response: 18DAF1100562E6003818
