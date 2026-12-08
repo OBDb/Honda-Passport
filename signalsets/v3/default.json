@@ -272,7 +272,7 @@
   ]},
 { "hdr": "DA1E", "rax": "1E", "cmd": {"22": "3083"}, "freq": 5, "dbgfilter": { "to": 2018, "years": [2021, 2022], "from": 2025 },
   "signals": [
-    {"id": "PASSPORT_ATF_T_V2", "path": "Transmission", "fmt": {"bix": 112, "len": 8, "max": 200, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "PASSPORT_ATF_T_V2", "path": "Transmission", "fmt": {"bix": 112, "len": 8, "max": 200, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "DA1E", "rax": "1E", "cmd": {"22": "3086"}, "freq": 0.25, "dbgfilter": { "to": 2018, "years": [2021, 2022], "from": 2025 },
   "signals": [
